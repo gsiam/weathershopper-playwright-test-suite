@@ -1,6 +1,6 @@
 # Weather Shopper — Test Automation
 
-Automated test suite for [Weather Shopper](http://weathershopper.pythonanywhere.com).
+Automated test suite for [Weather Shopper](https://weathershopper.pythonanywhere.com).
 
 ## Stack
 
